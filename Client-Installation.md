@@ -1,3 +1,4 @@
 ## Requirements
-- [cURL](https://curl.se/download.html)
-- [jq](https://stedolan.github.io/jq/download/)
+```bash
+sudo apt install -y curl jq pkg-config libasound2-dev libudev-dev
+```
