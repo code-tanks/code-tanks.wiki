@@ -62,6 +62,6 @@ Then visit http://localhost:8088/YOUR_TANK_ID-ANOTHER_TANK_ID-ETC_TANK_IDS to vi
 
 # Running (Desktop)
 ```bash
-cargo run --path desktop/ YOUR_TANK_ID ANOTHER_TANK_ID ETC_TANK_IDS
+cargo run --bin ctdesktop YOUR_TANK_ID ANOTHER_TANK_ID ETC_TANK_IDS
 ```
 You may enter multiple tank ids as well as duplicate tank ids.
