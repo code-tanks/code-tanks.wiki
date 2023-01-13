@@ -31,7 +31,7 @@ class MyTank(BaseTank):
             self.commands.append(commands.MOVE_FORWARD | commands.ROTATE_TANK_CLOCKWISE | commands.FIRE)
 
     def on_event(self, event):
-        self.i = self.i + 1
+        self.direction = self.direction + 1
 
 def create_tank():
     """Return an instance of your tank
