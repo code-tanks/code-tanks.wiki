@@ -31,3 +31,8 @@ Example:
 ```
 
 Running a build script will restart that respective container in the docker compose stack
+
+For resetting the database:
+```bash
+./scripts/dev/reset_db.sh
+```
