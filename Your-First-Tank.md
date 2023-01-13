@@ -58,7 +58,7 @@ This will output the build log for your code, otherwise it will return "building
 ./scripts/run_simulation.sh YOUR_TANK_ID ANOTHER_TANK_ID ETC_TANK_IDS
 ```
 You may enter multiple tank ids as well as duplicate tank ids. To check the status of the simulation, simply run the same command.
-Then visit http://localhost:8088/YOUR_TANK_ID-ANOTHER_TANK_ID-ETC_TANK_IDS
+Then visit http://localhost:8088/YOUR_TANK_ID-ANOTHER_TANK_ID-ETC_TANK_IDS to view the simulation.
 
 # Running (Desktop)
 ```bash
