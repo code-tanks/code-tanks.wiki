@@ -43,8 +43,6 @@ This a basic tank that spins and fires. Upon any event, it will spin in the oppo
 
 # Building
 
-*Ensure your connection to a Code-Tanks server*
-
 To upload your code
 ```bash
 ./scripts/upload_tank.sh my_tank.py
