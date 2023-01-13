@@ -19,8 +19,6 @@ Now bring up all code-tank services.
 docker compose up -d
 ```
 
-Now the server is accessible at [https://localhost:5001](https://localhost:5001)
-
 ## Development
 
 There are helper scripts to build this code from source in the directory `code-tanks/scripts/dev/`
